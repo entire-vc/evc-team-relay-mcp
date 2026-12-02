@@ -298,16 +298,22 @@ The MCP server wraps Team Relay's REST API into standard MCP tools. Team Relay s
 
 ---
 
-## Part of the Entire VC Toolbox
+## Integrations
 
-| Product | What it does | Link |
-|---------|-------------|------|
-| **Team Relay** | Self-hosted collaboration server | [repo](https://github.com/entire-vc/evc-team-relay) |
-| **Team Relay Sync** | Obsidian plugin for Team Relay | [install](https://community.obsidian.md/plugins/team-relay-sync) / [repo](https://github.com/entire-vc/evc-team-relay-obsidian) |
-| **Relay MCP** | MCP server for AI agents | this repo |
-| **OpenClaw Skill** | OpenClaw agent skill (bash) | [repo](https://github.com/entire-vc/evc-team-relay-openclaw-skill) |
-| **Local Sync** | Vault <-> AI dev tools sync | [repo](https://github.com/entire-vc/evc-local-sync-plugin) |
-| **Spark MCP** | MCP server for AI workflow catalog | [repo](https://github.com/entire-vc/evc-spark-mcp) |
+This MCP server connects to [EVC Team Relay](https://github.com/entire-vc/evc-team-relay). See the server's [integrations](https://github.com/entire-vc/evc-team-relay#integrations) for the available ways to work with Team Relay.
+
+- **Team Relay Sync (Obsidian)** — real-time sync, shared folders, and Agent Key creation in the plugin settings. [Install from Obsidian community plugins](https://community.obsidian.md/plugins/team-relay-sync) · [Repository](https://github.com/entire-vc/evc-team-relay-obsidian).
+- **BB plugin (`bb-plugin-team-relay`)** — work with a shared Team Relay vault from BB threads and the `bb relay` CLI. [Repository](https://github.com/entire-vc/bb-plugin-team-relay).
+
+  ```bash
+  bb plugin install git:https://github.com/entire-vc/bb-plugin-team-relay.git@v0.1.0
+  ```
+
+- **OpenClaw skill (`evc-team-relay-openclaw-skill`)** — bash REST integration. [Install from ClawHub](https://clawhub.ai/venturecrew/evc-team-relay) · [Repository](https://github.com/entire-vc/evc-team-relay-openclaw-skill). If your client supports MCP, use this MCP server instead.
+
+  ```bash
+  openclaw skills install @venturecrew/evc-team-relay
+  ```
 
 ## Community
 
