@@ -321,6 +321,7 @@ This MCP server connects to [EVC Team Relay](https://github.com/entire-vc/evc-te
 - [Discussions](https://github.com/entire-vc/.github/discussions)
 - <support@entire.vc>
 - [Where to get help and what to expect](https://github.com/entire-vc/evc-team-relay-mcp/blob/main/SUPPORT.md)
+- Weekly vetted AI tools & MCP digest → https://spark.entire.vc/drops
 
 [//]: # (mcp-name: io.github.entire-vc/evc-team-relay-mcp)
 
